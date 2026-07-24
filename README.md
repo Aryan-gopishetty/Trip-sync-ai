@@ -1,4 +1,4 @@
-# NitroStack Starter Template
+# NitroStack Starter 
 
 Minimal template for learning NitroStack fundamentals with a calculator-focused
 MCP server and basic widgets.
@@ -43,7 +43,7 @@ development.
 ## Community
 
 - Discord: <https://discord.gg/uVWey6UhuD>
-- X: <https://x.com/nitrostackai>
+
 - YouTube: <https://www.youtube.com/@nitrostackai>
 - LinkedIn: <https://linkedin.com/company/nitrostack-ai/>
 - GitHub: <https://github.com/nitrostackai>
